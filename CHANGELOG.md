@@ -119,3 +119,10 @@ The six software-initiative visuals are illustrative concepts **not actual appli
 - Expanded all six service pages with original content and visuals.
 - Added Google Maps listing and directions on Contact and office links across site.
 - Updated routes, sitemap and metadata; legacy URLs redirect.
+
+## V29 — Social previews and founder SEO (2026-12-08)
+- Added 15 branded OG JPEGs and complete route-specific social metadata across all 20 live routes.
+- Added a dedicated founder profile for Akshay Goyal with original portrait, descriptive image URLs, internal links and ProfilePage/Person markup.
+- Expanded entity and local SEO, per-service/application schemas, breadcrumb markup, XML image sitemap and canonical routing.
+- Fixed the malformed ampersand in the existing custom-service SVG and synchronized the router source with bundled HTML.
+- See README for deployment and Search Console verification steps.
